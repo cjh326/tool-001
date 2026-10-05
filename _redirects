@@ -1,10 +1,3 @@
-# Cloudflare Pages 重定向规则
-# 文档: https://developers.cloudflare.com/pages/configuration/redirects/
-# 语法: <来源> <目标> [状态码]   从上往下匹配，命中第一条即停止。
-# 占位域名由 _tools/configure-site.py 统一替换为真实域名。
-
-# 1) www 归一到主域名，避免同一内容被两个主机名索引
-https://www.tools.example.com/* https://tools.example.com/:splat 301
 
 # 2) 目录页规范化：把显式 index.html 收敛到目录形式，消除重复 URL
 /index.html / 301
